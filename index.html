@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Davide Quaglia Progetto per PCTO</title>
+    <link rel="stylesheet" href="css/index.css">
+    <script src="js/index.js" defer></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header id="navbar">
+        <div>
+            <div class="Shop">Negozio online di maglie da calcio: Italian Football Collection</div>
+        </div>
+        <nav>
+            <ul class="list-inline">
+                <li class="list-inline-item"><a href="#prodotti">Prodotti</a></li>
+                <li class="list-inline-item"><a href="#noi">Chi siamo</a></li>
+            </ul>
+        </nav>
+        <div id="carrello">
+            <button id="btncarrello" onclick="carrello()">Carrello</button>
+        </div>
+    </header>
+    <br><br><br><br>
+    <div class="allineamento">
+        <h1>Documento di avvertenze riguardo il sito:   -></h1>
+        <div class="container-descrizione">
+                <div class="box-testo">
+                    <p>
+                        Avvertenza: "Le misure delle maglie possono variare in base al modello della maglia"
+                    </p>
+                    <br><br>
+                    <p>
+                        Resi: "Ai sensi dell'art. 59 del Codice del Consumo, i prodotti personalizzati (con nome, numero o patch)
+                        <br>
+                         non possono essere restituiti o sostituiti, a meno di difetti di fabbrica"
+                    </p>
+                    <br><br>
+                    <p>
+                        Cambio Giocatore: "Non ci riteniamo responsabili per eventuali cambi di numero di maglia del giocatore o 
+                        <br>
+                        trasferimenti di mercato avvenuti dopo l'acquisto."
+                    </p>
+                    <br><br>
+                    <p>
+                        Lavaggio: "Lavare esclusivamente a rovescio, in acqua fredda (max 30°C) e senza ammorbidente.
+                        <br>
+                        Non utilizzare l'asciugatrice e non stirare direttamente sulle stampe."
+                    </p>
+                </div>
+        </div>
+    </div>
+    <br><br><br><br><br><br>
+    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modale" id="noi">Chi siamo</button>
+    <div class="modal fade" id="modale">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-success">
+                    <div class="modal-title">Chi siamo!!</div>
+                </div>
+                <div class="modal-body">
+                    <p>Ciao, sono un ragazzo appassionato di maglie da calcio originali, visita il mio sito per scoprire le maglie di questa stagione di Serie A in vendità!!!</p>
+                    <p>Se hai altri corrieri da suggerire per ampliare la nostra rete di commercio scrivici a questa E-mail: <a href="mailto:IFC@gmail.com" class="coloreMail">IFC@gmail.com</a></p>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-danger" data-bs-dismiss="modal">chiudi</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modale1">Spedizioni</button>
+    <div class="modal fade" id="modale1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-success">
+                    <div class="modal-title">Scopri la nostra politica sulle spedizioni</div>
+                </div>
+                <div class="modal-body">
+                    <p>Offriamo le spedizioni in tutta italia ma anche in europa, con queste compagnie!!</p>
+                    <p>(vedi carosello delle immagini)</p>
+                    <div class="modal-footer">
+                        <button class="btn btn-danger" data-bs-dismiss="modal">chiudi</button>
+                    </div>
+                </div>
+            </div>
+        </div>     
+    </div>
+    <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#modale4">Informazione</button>
+    <div class="modal fade" id="modale4">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-success">
+                    <div class="modal-title">Informazione</div>
+                </div>
+                <div class="modal-body">
+                    <p>si può inserire una maglia alla volta nel carrello, se si aggiungono più maglie verrà presa in considerazione solo la prima!</p>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-danger" data-bs-dismiss="modal">chiudi</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="carousel" class="carousel slide bg-dark" data-bs-ride="carousel" style="max-width: 500px; margin: 0 auto; border-radius: 24px;">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#carousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#carousel" data-bs-slide-to="2"></button>
+            <button type="button" data-bs-target="#carousel" data-bs-slide-to="3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active"> 
+                <div class="d-flex justify-content-center align-items-center" style="height: 150px;">
+                    <img src="img/fedexCorriere.png" alt="fedex" class="img-fluid carousel-img">
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="d-flex justify-content-center align-items-center" style="height: 150px;">
+                    <img src="img/amazon.jpg" alt="amazon" class="img-fluid carousel-img">
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="d-flex justify-content-center align-items-center" style="height: 150px;">
+                    <img src="img/brt.png" alt="brt" class="img-fluid carousel-img">
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="d-flex justify-content-center align-items-center" style="height: 150px;">
+                    <img src="img/poste.png" alt="PI" class="img-fluid carousel-img">
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+    <br><br><br><br><br>
+    <div class="container-fluid" style="text-align: center;">
+        <p>Guarda il secondo carosello e acquista la maglia dei tuoi idoli!!</p>
+        <p>scorri in alto sulla tendina rossa e clicca su prodotti per scoprire le nostre offerte</p>
+    </div>
+    <div id="carousel2" class="carousel slide bg-dark" data-bs-ride="carousel" style="max-width: 800px; margin: 0 auto; border-radius: 24px; height: 400px;">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carousel2" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#carousel2" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#carousel2" data-bs-slide-to="2"></button>
+            <button type="button" data-bs-target="#carousel2" data-bs-slide-to="3"></button>
+            <button type="button" data-bs-target="#carousel2" data-bs-slide-to="4"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active"> 
+                <div class="d-flex justify-content-center align-items-center" style="height: 300px;">
+                    <img src="img/comoCarosello.jpg" alt="como" class="img-fluid carousel-img">
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="d-flex justify-content-center align-items-center" style="height: 300px;">
+                    <img src="img/interCarosello.jpg" alt="inter" class="img-fluid carousel-img">
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="d-flex justify-content-center align-items-center" style="height: 300px;">
+                    <img src="img/JuveCarosello.jpg" alt="juve" class="img-fluid carousel-img">
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="d-flex justify-content-center align-items-center" style="height: 300px;">
+                    <img src="img/milanCarosello.jpg" alt="milan" class="img-fluid carousel-img">
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="d-flex justify-content-center align-items-center" style="height: 300px;">
+                    <img src="img/RomaCarosello.jpg" alt="roma" class="img-fluid carousel-img">
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carousel2" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carousel2" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+    <br><br><br><br>
+    <div id="prodotti">
+        <h3>Benvenuto nella sezione prodotti, clicca su un bottone-squadra per vedere il materiale che abbiamo di quella categoria</h3>
+        <br>
+        <button class="bottoni" onclick="milan()">Ac Milan❤️🖤 <a href="#noi"></a></button>
+        <br><br>
+        <button class="bottoni" onclick="inter()">Fc Inter🖤💙</button>
+        <br><br>
+        <button class="bottoni" onclick="juve()">Fc Juventus🤍🖤</button>
+        <br><br>
+        <button class="bottoni" onclick="napoli()">Ssc Napoli💙💙</button>
+        <br><br>
+        <button class="bottoni" onclick="roma()">As Roma🧡❤️</button>
+        <br><br>
+        <button class="bottoni" onclick="lazio()">SS Lazio🤍💙</button>
+        <br><br>
+        <button class="bottoni" onclick="altre()">Altre Squadre⚽⚽</button>
+    </div>
+    <br><br><br>
+    <div class="container-fluid">
+        <a href="#carrello" type="button" class="btn btn-success">torna a carrello</a>
+        <h3>Ac Milan❤️🖤</h3>
+    <div id="milan" class="mod-carte">
+        <div class="card" id="cartaM">
+            <img src="img/milanHome.jpg" alt="milan Home" id="img1" class="card-img-top img-fluid img-thumbnail">  
+            <div class="card-body">
+                <p class="card-title fw-bold">Milan Home</p>
+                <p class="card-text">Ecco la maglia del milan della stagione 2025-2026</p>
+                <p>90.00€</p>
+            </div>
+            <div class="card-footer">
+                <button class="btn bg-primary text-white">Acquista</button>
+            </div>
+        </div>
+        <div class="card" id="cartaM1">
+            <img src="img/milanAway.jpg" alt="milan away" id="img2" class="card-img-top img-fluid img-thumbnail">  
+            <div class="card-body">
+                <p class="card-title fw-bold">Milan Away</p>
+                <p class="card-text">Ecco la maglia del milan della stagione 2025-2026</p>
+                <p>90.00€</p>
+            </div>
+            <div class="card-footer">
+                <button class="btn bg-primary text-white">Acquista</button>
+            </div>
+        </div>
+        <div class="card" id="cartaM2">
+            <img src="img/milanThird.jpg" alt="milan third" id="img3" class="card-img-top img-fluid img-thumbnail">  
+            <div class="card-body">
+                <p class="card-title fw-bold">Milan Third</p>
+                <p class="card-text">Ecco la maglia del milan della stagione 2025-2026</p>
+                <p>90.00€</p>
+            </div>
+            <div class="card-footer">
+                <button class="btn bg-primary text-white">Acquista</button>
+            </div>
+        </div>
+    </div>
+    <br><br><br>
+    <h3>Fc Inter🖤💙</h3>
+    <div id="inter" class="mod-carte">
+        <div class="card" id="cartaI">
+            <img src="img/interHome.jpg" alt="inter Home" id="img4" class="card-img-top img-fluid img-thumbnail">  
+            <div class="card-body">
+                <p class="card-title fw-bold">Inter Home</p>
+                <p class="card-text">Ecco la maglia dell'Inter della stagione 2025-2026</p>
+                <p>90.00€</p>
+            </div>
+            <div class="card-footer">
+                <button class="btn bg-primary text-white">Acquista</button>
+            </div>
+        </div>
+        <div class="card" id="cartaI1">
+            <img src="img/interAway.jpg" alt="inter away" id="img5" class="card-img-top img-fluid img-thumbnail">  
+            <div class="card-body">
+                <p class="card-title fw-bold">Inter Away</p>
+                <p class="card-text">Ecco la maglia dell'Inter della stagione 2025-2026</p>
+                <p>90.00€</p>
+            </div>
+            <div class="card-footer">
+                <button class="btn bg-primary text-white">Acquista</button>
+            </div>
+        </div>
+        <div class="card" id="cartaI2">
+            <img src="img/interThird.jpg" alt="inter third" id="img6" class="card-img-top img-fluid img-thumbnail">  
+            <div class="card-body">
+                <p class="card-title fw-bold">Inter Third</p>
+                <p class="card-text">Ecco la maglia dell'Inter della stagione 2025-2026</p>
+                <p>90.00€</p>
+            </div>
+            <div class="card-footer">
+                <button class="btn bg-primary text-white">Acquista</button>
+            </div>
+        </div>
+    </div>
+    <br><br><br>
+    <h3>Fc Juventus🤍🖤</h3>
+    <div id="juve" class="mod-carte">
+        <div class="card" id="cartaJ">
+        <img src="img/juveHome.jpg" alt="juve Home" id="img7" class="card-img-top img-fluid img-thumbnail">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Juve Home</p>
+            <p class="card-text">Ecco la maglia della Juve della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    <div class="card" id="cartaJ1">
+        <img src="img/juveAway.jpg" alt="juve Away" id="img8" class="card-img-top img-fluid img-thumbnail">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Juve Away</p>
+            <p class="card-text">Ecco la maglia della Juve della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    <div class="card" id="cartaJ2">
+        <img src="img/juveThird.jpg" alt="juve Third" id="img9" class="card-img-top img-fluid img-thumbnail">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Juve Third</p>
+            <p class="card-text">Ecco la maglia della Juve della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    </div>
+    <br><br><br>
+    <h3>Ssc Napoli💙💙</h3>
+    <div id="napoli" class="mod-carte">
+        <div class="card" id="cartaN">
+        <img src="img/napoliHome.jpg" alt="napoli Home" id="img10" class="card-img-top img-fluid img-thumbnail">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Napoli Home</p>
+            <p class="card-text">Ecco la maglia del Napoli della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    <div class="card" id="cartaN1">
+        <img src="img/napoliAway.jpg" alt="napoli Away" id="img11" class="card-img-top img-fluid img-thumbnail">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Napoli Away</p>
+            <p class="card-text">Ecco la maglia del Napoli della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    <div class="card" id="cartaN2">
+        <img src="img/napoliThird.jpg" alt="napoli Third" id="img12" class="card-img-top img-fluid img-thumbnail">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Napoli Third</p>
+            <p class="card-text">Ecco la maglia del Napoli della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    </div>
+    <br><br><br>
+    <h3>As Roma🧡❤️</h3>
+    <div id="roma" class="mod-carte">
+        <div class="card" id="cartaR">
+        <img src="img/romaHome.jpg" alt="roma Home" id="img13" class="card-img-top img-fluid img-thumbnail">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Roma Home</p>
+            <p class="card-text">Ecco la maglia della Roma della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    <div class="card" id="cartaR1">
+        <img src="img/romaAway.jpg" alt="roma Away" id="img14" class="card-img-top img-fluid img-thumbnail">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Roma Away</p>
+            <p class="card-text">Ecco la maglia della Roma della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    <div class="card" id="cartaR2">
+        <img src="img/romaThird.jpg" alt="roma Third" id="img15" class="card-img-top img-fluid img-thumbnail">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Roma Third</p>
+            <p class="card-text">Ecco la maglia della Roma della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    </div>
+    <br><br><br>
+     <h3>SS Lazio🤍💙</h3>
+    <div id="lazio" class="mod-carte">
+       <div class="card" id="cartaL">
+        <img src="img/lazioHome.jpg" alt="lazio Home" id="img16" class="card-img-top img-fluid img-thumbnail">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Lazio Home</p>
+            <p class="card-text">Ecco la maglia della Lazio della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    <div class="card" id="cartaL1">
+        <img src="img/lazioAway.jpg" alt="lazio Away" id="img17" class="card-img-top img-fluid img-thumbnail">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Lazio Away</p>
+            <p class="card-text">Ecco la maglia della Lazio della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    <div class="card" id="cartaL2">
+        <img src="img/lazioThird.jpg" alt="lazio Third" id="img18" class="card-img-top img-fluid img-thumbnail">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Lazio Third</p>
+            <p class="card-text">Ecco la maglia della Lazio della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    </div>
+    <br><br><br>
+
+    <!--altre squadre-->
+    <h3>Altre Squadre⚽⚽</h3>
+    <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#modale3">Informazione</button>
+    <div class="modal fade" id="modale3">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-success">
+                    <div class="modal-title">Informazione di servizio</div>
+                </div>
+                <div class="modal-body">
+                    <p>Spiacenti, le maglie che vedrete qua sotto sono le ultime rimaste!!</p>
+                    <div class="modal-footer">
+                        <button class="btn btn-danger" data-bs-dismiss="modal">chiudi</button>
+                    </div>
+                </div>
+            </div>
+        </div>     
+    </div>
+    <br><br>
+    <div class="mod-altre">
+        <div class="card altre">
+        <img src="img/comoHome.jpg" alt="Como Home" class="card-img-top img-fluid img-thumbnail numero">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Como Home</p>
+            <p class="card-text">Ecco la maglia del Como della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    <div class="card altre">
+        <img src="img/comoAway.jpg" alt="Como Away" class="card-img-top img-fluid img-thumbnail numero">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Como Away</p>
+            <p class="card-text">Ecco la maglia del Como della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    <div class="card altre">
+        <img src="img/bolognaHome.jpg" alt="Bologna Home" class="card-img-top img-fluid img-thumbnail numero">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Bologna Home</p>
+            <p class="card-text">Ecco la maglia del Bologna della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    <div class="card altre">
+        <img src="img/bolognaAway.jpg" alt="Bologna Away" class="card-img-top img-fluid img-thumbnail numero">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Bologna Away</p>
+            <p class="card-text">Ecco la maglia del Bologna della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    <div class="card altre">
+        <img src="img/atalantaHome.jpg" alt="Atalanta Home" class="card-img-top img-fluid img-thumbnail numero">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Atalanta Home</p>
+            <p class="card-text">Ecco la maglia dell'Atalanta della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    <div class="card altre">
+        <img src="img/atalantaAway.jpg" alt="Atalanta Away" class="card-img-top img-fluid img-thumbnail numero">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Atalanta Away</p>
+            <p class="card-text">Ecco la maglia dell'Atalanta della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    <div class="card altre">
+        <img src="img/toroHome.jpg" alt="Torino Home" class="card-img-top img-fluid img-thumbnail numero">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Torino Home</p>
+            <p class="card-text">Ecco la maglia del Torino della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    <div class="card altre">
+        <img src="img/toroAway.jpg" alt="Torino Away" class="card-img-top img-fluid img-thumbnail numero">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Torino Away</p>
+            <p class="card-text">Ecco la maglia del Torino della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    <div class="card altre">
+        <img src="img/fiorentinaHome.jpg" alt="Fiorentina Home" class="card-img-top img-fluid img-thumbnail numero">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Fiorentina Home</p>
+            <p class="card-text">Ecco la maglia della Fiorentina della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    <div class="card altre">
+        <img src="img/fiorentinaAway.jpg" alt="Fiorentina Away" class="card-img-top img-fluid img-thumbnail numero">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Fiorentina Away</p>
+            <p class="card-text">Ecco la maglia della Fiorentina della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    <div class="card altre">
+        <img src="img/genoaHome.jpg" alt="Genoa Home" class="card-img-top img-fluid img-thumbnail numero">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Genoa Home</p>
+            <p class="card-text">Ecco la maglia del Genoa della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    <div class="card altre">
+        <img src="img/genoaAway.jpg" alt="Genoa Away" class="card-img-top img-fluid img-thumbnail numero">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Genoa Away</p>
+            <p class="card-text">Ecco la maglia del Genoa della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    <div class="card altre">
+        <img src="img/udineseHome.jpg" alt="Udinese Home" class="card-img-top img-fluid img-thumbnail numero">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Udinese Home</p>
+            <p class="card-text">Ecco la maglia dell'Udinese della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    <div class="card altre">
+        <img src="img/sassuoloHome.jpg" alt="Sassuolo Home" class="card-img-top img-fluid img-thumbnail numero">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Sassuolo Home</p>
+            <p class="card-text">Ecco la maglia del Sassuolo della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    <div class="card altre">
+        <img src="img/parmaHome.jpg" alt="Parma Home" class="card-img-top img-fluid img-thumbnail numero">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Parma Home</p>
+            <p class="card-text">Ecco la maglia del Parma della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    <div class="card altre">
+        <img src="img/cagliariHome.jpg" alt="Cagliari Home" class="card-img-top img-fluid img-thumbnail numero">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Cagliari Home</p>
+            <p class="card-text">Ecco la maglia del Cagliari della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    <div class="card altre">
+        <img src="img/lecceHome.jpg" alt="Lecce Home" class="card-img-top img-fluid img-thumbnail numero">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Lecce Home</p>
+            <p class="card-text">Ecco la maglia del Lecce della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    <div class="card altre">
+        <img src="img/cremoneseHome.jpg" alt="Cremonese Home" class="card-img-top img-fluid img-thumbnail numero">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Cremonese Home</p>
+            <p class="card-text">Ecco la maglia della Cremonese della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    <div class="card altre">
+        <img src="img/hellasHome.jpg" alt="Hellas Home" class="card-img-top img-fluid img-thumbnail numero">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Hellas Home</p>
+            <p class="card-text">Ecco la maglia dell'Hellas Verona della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    <div class="card altre">
+        <img src="img/pisaHome.jpg" alt="Pisa Home" class="card-img-top img-fluid img-thumbnail numero">  
+        <div class="card-body">
+            <p class="card-title fw-bold">Pisa Home</p>
+            <p class="card-text">Ecco la maglia del Pisa della stagione 2025-2026</p>
+            <p>90.00€</p>
+        </div>
+        <div class="card-footer">
+            <button class="btn bg-primary text-white">Acquista</button>
+        </div>
+    </div>
+    </div> <!--chiusura primo div altre-->
+    <br><br><br>
+    <a href="#carrello" type="button" class="btn btn-success">torna a carrello</a>
+    <footer class="footer-top">
+        <div class="footer-container">
+            <div>
+                <h4>IFC Shop ⚽</h4>
+                <p>La tua passione per il calcio, direttamente a casa tua. Maglie originali e spedizioni veloci.</p>
+            </div>
+            <div>
+                <h4>Pagamenti Sicuri</h4>
+                <div>
+                    <span>💳 Visa / Mastercard</span><br>
+                    <span>🅿️ PayPal</span><br>
+                    <span>📲 Apple Pay</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 IFC Shop - Tutti i diritti riservati</p>
+        </div>
+    </footer>
+</body>
+</html>

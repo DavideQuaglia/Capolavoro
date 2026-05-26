@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrello IFC</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/index.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body class="bg-danger">
+    <div class="container">
+        <div class="text-center text-white mb-4">
+            <h2>Completa il tuo Ordine 🛒</h2>
+            <p>Inserisci i dati per ricevere la tua maglia ufficiale</p>
+        </div>
+        <br><br>
+        <div class="card p-4  mx-auto" style="max-width: 650px; background-color: black; color: white; border: 4px solid navy; border-radius: 24px;">    
+            <form> 
+                <h4 class="text-info">1. Spedizione</h4>
+                <div class="mb-3">
+                    <label for="indirizzo" class="form-label">Indirizzo di Consegna</label>
+                    <input type="text" class="form-control" id="indirizzo" placeholder="Via, Numero, Città" required>
+                </div>
+                <div class="mb-3">
+                    <label for="telefono" class="form-label">Numero di Telefono</label>
+                    <input type="tel" class="form-control" id="telefono" placeholder="Es. 3331234567" required>
+                </div>
+                <div class="mb-3">
+                    <label for="corriere" class="form-label">Seleziona il Corriere</label>
+                    <select class="form-select" id="corriere" required>
+                        <option value="" selected disabled>Scegli il corriere</option>
+                        <option value="fedex">FEDEX</option>
+                        <option value="brt">BRT Corriere Espresso</option>
+                        <option value="brt">Amazon</option>
+                        <option value="poste">Poste Italiane (Economico)</option>
+                    </select>
+                </div>
+                <h4 class="text-info">2. Personalizzazione</h4>  
+                <div class="mb-3">
+                    <label for="personalizzazione" class="form-label">Nome e Numero sulla maglia (Opzionale)</label>
+                    <input type="text" class="form-control" id="personalizzazione" placeholder="Es. IBRAHIMOVIC 11 (Lascia vuoto se non la vuoi personalizzare)">
+                </div>
+                <div class="mb-3">
+                    <label for="taglie" class="form-label">Seleziona la taglia</label>
+                    <select class="form-select" id="taglie" required>
+                        <option value="" selected disabled>Scegli le taglie</option>
+                        <option value="xs">XS</option>
+                        <option value="s">S</option>
+                        <option value="m">M</option>
+                        <option value="l">L</option>
+                        <option value="xl">XL</option>
+                        <option value="2xl">2XL</option>
+                        <option value="3xl">3XL</option>
+                    </select>
+                </div>
+                <h4 class="text-info">3. Pagamento</h4>
+                <div class="mb-3">
+                    <label class="form-label d-block">Tipologia di Carta</label>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="tipoCarta" id="visa" value="visa" required>
+                        <label class="form-check-label" for="visa">Visa</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="tipoCarta" id="mastercard" value="mastercard">
+                        <label class="form-check-label" for="mastercard">Mastercard</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="tipoCarta" id="postepay" value="postepay">
+                        <label class="form-check-label" for="postepay">Postepay</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="tipoCarta" id="Bancomat" value="Bancomat">
+                        <label class="form-check-label" for="Bancomat">Bancomat</label>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-8 mb-3">
+                        <label for="numeroCarta" class="form-label">Numero Carta</label>
+                        <input type="text" class="form-control" id="numeroCarta" placeholder="0000 0000 0000 0000" required>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <label for="pinCarta" class="form-label">PIN / CVC</label>
+                        <input type="password" class="form-control" id="pinCarta" placeholder="***" maxlength="3" required>
+                    </div>
+                </div>
+                <div class="mt-4">
+                    <button type="submit" class="btn btn-success w-100 fw-bold">Conferma l'Ordine ed Invia</button>
+                </div>
+            </form>
+            <button class="btn btn-dark  fw-bold" data-bs-toggle="modal" data-bs-target="#modale5">Torna all'altra pagina!</button>
+            <div class="modal fade" id="modale5">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header bg-dark">
+                            <div class="modal-title text-white">Ordine Inviato!</div>
+                        </div>
+                        <div class="modal-body">
+                            <p>L'ordine verrà preparato al più presto, è sarà dal suo indirizzo di consegna al più presto</p>
+                        </div>
+                        <div class="modal-footer bg-dark">
+                            <p>GRAZIE PER AVER SCELTO IFC</p>
+                            <button class="btn btn-danger" data-bs-dismiss="modal">chiudi</button>
+                            <a href="index.html" type="button" class="btn bg-success text-white">← Torna al negozio</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div> 
+    </div>
+</body>
+</html>

@@ -1,0 +1,146 @@
+
+#navbar{
+    display: flex;
+    justify-content: space-around;
+    background-color: red;
+    border: 5px solid white;
+    height: 70px;
+    width: 100%;
+    align-items: center;
+    flex-direction: row;
+    /*position: fixed;
+    z-index: 9999;*/
+    box-shadow: 3px 4px 12px black;
+}
+ul{
+    list-style: none;
+}
+.Shop{
+    color: black;
+    font-size: 24px;
+    font-weight: bold;
+}
+#btncarrello{
+    background-color: blue;
+    color: white;
+    font-weight: bold;
+    border-radius: 24px;
+    border: 5px solid darkblue;
+    height: 60px;
+    width: 100px;
+}
+#btncarrello:hover{
+    width: 150px;
+}
+#prodotti{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px;
+}
+.container-descrizione {
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 25px;
+    width: 100%;
+    max-width: 1200px;
+    box-shadow: 3px 4px 12px black;
+    height: 150px;
+}
+.box-testo {
+    border-radius: 12px;
+    padding: 15px;
+    height: 90px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    white-space: nowrap;
+    color: black;
+    font-size: 20px;
+}
+.allineamento{
+    display: flex;
+    justify-content: center;
+}
+#racc-immagini{
+    border: 2px solid red;
+}
+.space-img{
+    padding: 15px;
+}
+.Info{
+    background: url("../img/campoCalcioSfondo.png") center/cover;
+}
+.colore{
+    color: white;
+}
+.coloreMail{
+    color: red;
+}
+.bottoni{
+    color: white;
+    background-color: lightgreen;
+    font-size: 20px;
+    font-weight: bold;
+    height: 100px;
+    width: 200px;
+    border-radius: 20px;
+    border: 2px solid white;
+}
+.bottoni:hover {
+    transform: scale(1.1);
+}
+.footer-top{
+    background-color:rgba(9, 62, 58, 1);
+    color: white;
+    padding: 40px;
+    margin-top: 50px;
+}
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    max-width: 1100px;
+    padding: 20px;
+}
+.footer-bottom {
+    text-align: center;
+    border: 1px solid darkgray;
+    margin-top: 30px;
+    padding-top: 20px;
+    font-size: 14px;
+    color: grey;
+}
+.mod-carte{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px;
+}
+#cartaM, #cartaM1, #cartaM2, #cartaI, #cartaI1, #cartaI2, #cartaJ, #cartaJ1, #cartaJ2, #cartaN, #cartaN1, #cartaN2, #cartaR, #cartaR1, #cartaR2, #cartaL, #cartaL1, #cartaL2{
+    height: 450px;
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    box-shadow: 2px 4px 12px black;
+}
+#img1, #img2, #img3,  #img4, #img5, #img6, #img7, #img8, #img9, #img10, #img11, #img12, #img13, #img14, #img15, #img16, #img17, #img18{
+    height: 200px;
+    width: 200px;
+}
+.altre{
+    height: 450px;
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    box-shadow: 2px 4px 12px black;  
+}
+.numero{
+    height: 200px;
+    width: 200px;  
+}
+.mod-altre{
+   display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 20px; 
+}
